@@ -1,0 +1,17 @@
+:root { color-scheme: light; font: 15px/1.6 "Segoe UI", "Microsoft YaHei", sans-serif; color: #172b23; background: #f6f6ef; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+main { max-width: 620px; margin: auto; padding: 26px; }
+header { display: flex; align-items: center; gap: 13px; }
+header img { width: 40px; height: 40px; }
+h1 { margin: 0; font-size: 28px; letter-spacing: -.7px; }
+#library { color: #56675b; margin: 10px 0 20px; overflow-wrap: anywhere; }
+section { display: grid; gap: 9px; }
+button { appearance: none; border: 1px solid #dce3d6; border-radius: 15px; padding: 11px 14px; text-align: left; background: #fdfdf8; color: #175e4b; font: inherit; font-weight: 650; cursor: pointer; }
+button:first-child { background: #175e4b; border-color: #175e4b; color: white; }
+button:hover { filter: brightness(.96); }
+button:disabled { opacity: .55; cursor: default; }
+.guide { margin: 15px 0; color: #56675b; }
+#status { min-height: 40px; max-height: 190px; overflow: auto; white-space: pre-wrap; overflow-wrap: anywhere; font: inherit; color: #175e4b; }
+
+.merge { display: flex; gap: 7px; align-items: center; font-size: 13px; padding: 6px 0; }

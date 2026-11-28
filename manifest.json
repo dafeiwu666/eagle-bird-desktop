@@ -1,0 +1,18 @@
+{
+  "id": "6ffe2b92-4e78-42d3-bc18-fd880b9e9a99",
+  "version": "1.1.1",
+  "platform": "all",
+  "arch": "all",
+  "name": "bird-eagle手机电脑互导",
+  "logo": "/logo.png",
+  "keywords": ["Bird", "Android", "Import", "Export"],
+  "devTools": false,
+  "main": {
+    "url": "index.html",
+    "width": 570,
+    "height": 520,
+    "minWidth": 460,
+    "minHeight": 400,
+    "backgroundColor": "#f6f6ef"
+  }
+}

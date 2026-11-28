@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self';">
+  <title>bird-eagle手机电脑互导</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="window.js"></script>
+</head>
+<body>
+  <main>
+    <header><img alt="" src="logo.png"><h1>bird-eagle手机电脑互导</h1></header>
+    <p id="library" aria-live="polite">正在读取当前素材库…</p>
+    <section aria-label="交换素材">
+      <button id="import" disabled>导入 Bird 交换包</button>
+      <label class="merge"><input id="update-existing" type="checkbox"> 同时更新已有素材信息</label>
+      <button id="selected" disabled>导出选中素材</button>
+      <button id="all" disabled>导出当前素材库</button>
+    </section>
+    <p class="guide">将 .birdpack 文件传到另一台设备，再在 Bird 或 Eagle 插件中选择导入。</p>
+    <pre id="status" role="status" aria-live="polite"></pre>
+  </main>
+</body>
+</html>
